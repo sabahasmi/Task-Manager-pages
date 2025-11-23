@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Interactive Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app-container">
+    <header class="app-header">
+      <div>
+        <div class="app-title">Task Manager</div>
+        <div class="app-subtitle">Smart tasks with coding & learing</div>
+      </div>
+      <div class="counter-pill">
+        <span id="pending-count">0</span> pending
+      </div>
+    </header>
+
+    <!-- Input -->
+    <form id="task-form" class="task-form">
+      <input id="task-input" class="task-input" type="text" placeholder="Add a new task..." autocomplete="off">
+      <button type="submit" class="add-btn">+ Add</button>
+    </form>
+
+    <!-- Filters -->
+    <div class="filters">
+      <button onclick="filterTasks('all')" class="filter-btn active">All</button>
+      <button onclick="filterTasks('active')" class="filter-btn">Active</button>
+      <button onclick="filterTasks('completed')" class="filter-btn">Completed</button>
+    </div>
+
+    <!-- Empty state -->
+    <div id="empty-state" class="empty-state">No tasks yet. Start adding ✨</div>
+
+    <!-- List -->
+    <ul id="task-list" class="task-list"></ul>
+
+    <!-- Footer -->
+    <div class="footer-row">
+      <span id="total-count-text">0 total tasks</span>
+      <button id="clear-completed" class="clear-completed-btn">Clear completed</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
